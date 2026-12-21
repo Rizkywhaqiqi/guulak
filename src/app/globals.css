@@ -442,3 +442,61 @@ button:focus-visible,a:focus-visible,input:focus-visible { outline: 3px solid va
 @media(max-width:1000px){.guulak-outlet-grid,.guulak-home-outlet-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:800px){.guulak-outlet-hero-layout {grid-template-columns:1fr;gap:28px}.guulak-outlet-hero h1{font-size:clamp(3rem,10vw,5rem)}}
 @media(max-width:550px){.guulak-home-outlet-grid,.guulak-outlet-grid{grid-template-columns:1fr}.guulak-outlet-card{min-height:0;padding:19px}.guulak-home-outlet-card{padding:15px}}
+
+
+/* GUULAK ordering — one shared flow on all pages. */
+.commerce-dialog-open { overflow:hidden; }
+.commerce-dialog { position:fixed; inset:0; margin:auto; width:min(560px,calc(100% - 32px)); max-width:none; max-height:calc(100dvh - 32px); padding:0; overflow:auto; overscroll-behavior:contain; color:var(--ink); background:var(--paper); border:2px solid var(--ink); border-radius:20px; box-shadow:6px 6px var(--ink); font-family:Arial,sans-serif; }
+.commerce-dialog::backdrop {background:#242424a6; backdrop-filter:blur(3px);}
+.commerce-dialog[open] {animation:commerce-reveal .2s ease-out;}
+@keyframes commerce-reveal {from {opacity:0;transform:translateY(16px)} to {opacity:1;transform:translateY(0)}}
+.commerce-dialog-inner {padding:clamp(20px,4vw,32px);}
+.commerce-dialog-heading {display:flex;align-items:flex-start;justify-content:space-between;gap:12px;}
+.commerce-eyebrow {font-size:.7rem;letter-spacing:.13em;font-weight:900;margin:0 0 8px;color:#79520a;}
+.commerce-dialog h2 {font:900 clamp(1.9rem,4vw,2.7rem)/1 var(--display);letter-spacing:-.04em;margin:0;}
+.commerce-close {border:1px solid var(--ink);border-radius:8px;background:transparent;min-height:44px;padding:10px 14px;font-size:.82rem;font-weight:800;flex-shrink:0;}
+.commerce-dialog-copy {font-size:.95rem;line-height:1.55;margin:16px 0 20px;}
+.commerce-platforms {display:grid;gap:10px;}
+.commerce-platform {display:flex;justify-content:space-between;align-items:center;gap:14px;padding:15px 16px;min-height:72px;border:1.5px solid var(--ink);border-radius:11px;background:white;transition:background .18s,transform .18s;}
+.commerce-platform:hover {background:var(--cream);transform:translateY(-1px);}
+.commerce-platform-primary,.commerce-platform-primary:hover {background:var(--sun);box-shadow:2px 3px var(--ink);}
+.commerce-platform strong {display:block;font-size:1.05rem;font-weight:900;line-height:1.2;}
+.commerce-platform small {display:block;font-size:.78rem;line-height:1.4;margin-top:5px;color:#515151;}
+.commerce-platform-action {font-size:.78rem;font-weight:800;border-radius:7px;background:var(--ink);color:white;padding:9px 12px;flex-shrink:0;}
+.commerce-note {font-size:.76rem;line-height:1.55;color:#565656;margin:18px 0;}
+.commerce-support {display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;border-top:1px solid #33333325;padding-top:15px;font-size:.85rem;line-height:1.4;}
+.commerce-support a {font-weight:800;text-decoration:underline;text-underline-offset:3px;}
+.commerce-mobile-nav {display:none;}
+.commerce-menu-panel {display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;background:var(--sun);border:2px solid var(--ink);border-radius:14px;padding:clamp(18px,3vw,30px);box-shadow:3px 4px var(--ink);}
+.commerce-menu-panel h2,.commerce-contact-grid h2 {font-family:var(--display);font-size:clamp(1.2rem,2.5vw,1.65rem);font-weight:900;margin:0 0 8px;line-height:1.2;letter-spacing:-.035em;}
+.inner-page .commerce-menu-panel p,.inner-page .commerce-contact-grid p {font-size:.95rem;line-height:1.5;margin:0;}
+.commerce-menu-actions {display:flex;gap:10px;flex-wrap:wrap;}
+.commerce-menu-actions .button,.commerce-contact-grid .button {border-radius:9px;padding:13px 19px;min-height:44px;}
+.commerce-card-order {display:block;width:100%;min-height:44px;padding:12px 15px;background:var(--ink);border:2px solid var(--ink);color:white;border-radius:9px;font-size:.9rem;font-weight:800;font-family:Arial,sans-serif;transition:background .18s;}
+.commerce-card-order:hover {background:var(--sun);color:var(--ink);}
+.menu-card {display:flex;flex-direction:column;}
+.menu-card-description {flex:1;}
+.commerce-contact-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;}
+.commerce-contact-grid article {display:flex;flex-direction:column;align-items:flex-start;gap:15px;border:2px solid var(--ink);padding:24px;background:var(--paper);border-radius:12px;box-shadow:3px 4px var(--ink);}
+.commerce-contact-grid article .button {margin-top:auto;}
+@media(min-width:801px) and (max-width:1050px) {
+  .desktop-nav {display:none;}
+  .nav-shell {justify-content:flex-start;}
+  .nav-pill {margin-left:auto;}
+  .mobile-toggle {display:block;border:0;background:transparent;padding:8px;}
+  .mobile-nav {display:flex;flex-direction:column;padding:0 6vw 20px;}
+  .mobile-nav a {padding:14px 0;border-top:1px solid #ffffff35;font-weight:900;}
+}
+@media(max-width:800px) {
+  body {padding-bottom:calc(72px + env(safe-area-inset-bottom,0px));}
+  .commerce-mobile-nav {position:fixed;inset:auto 0 0;z-index:65;display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(90px,1.3fr);align-items:center;gap:5px;padding:9px 10px calc(9px + env(safe-area-inset-bottom,0px));background:var(--paper);border-top:2px solid var(--ink);box-shadow:0 -5px 20px #33333312;font:800 .79rem/1.2 Arial,sans-serif;}
+  .commerce-mobile-nav a,.commerce-mobile-order {display:flex;align-items:center;justify-content:center;min-height:48px;padding:8px 4px;border-radius:8px;}
+  .commerce-mobile-nav a[aria-current="page"] {background:var(--cream);color:var(--ink);box-shadow:inset 0 -3px var(--orange);}
+  .commerce-mobile-order {background:var(--sun);border:1.5px solid var(--ink);box-shadow:2px 2px var(--ink);white-space:nowrap;}
+  .commerce-dialog {inset:auto 0 0;width:100%;max-height:calc(100dvh - 16px);margin:0;border-radius:20px 20px 0 0;border-bottom:0;box-shadow:none;}
+  .commerce-dialog-inner {padding:22px 20px calc(22px + env(safe-area-inset-bottom,0px));}
+  .commerce-contact-grid {grid-template-columns:1fr;}
+  .commerce-menu-actions {width:100%;}
+  .commerce-menu-actions .button {flex:1;min-width:120px;}
+}
+@media(prefers-reduced-motion:reduce) {.commerce-dialog[open]{animation:none}.commerce-platform,.commerce-card-order{transition:none}}

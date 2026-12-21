@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowDown, ArrowUpRight } from "lucide-react";
+import { ArrowDown } from "lucide-react";
+import { OrderButton } from "@/components/commerce/OrderProvider";
 import { brandImage } from "@/data/site";
 
 export function Hero() {
@@ -12,8 +13,8 @@ export function Hero() {
           <h1 id="hero-heading">RASA SERU.<br/><em>MOMEN</em><br/>BARENG<span className="guulak-hero-mark">!</span></h1>
           <p className="guulak-lead">Rasa Korea, suasana seru, dan selalu ada alasan untuk makan bareng.</p>
           <div className="guulak-hero-actions">
-            <Link className="button button-dark" href="/menu">Explore Menu <ArrowUpRight size={20} aria-hidden /></Link>
-            <Link className="button button-outline" href="/outlets">Find Us <ArrowUpRight size={20} aria-hidden /></Link>
+            <OrderButton className="button button-dark">Order Now</OrderButton>
+            <Link className="button button-outline" href="/menu">Explore Menu</Link>
           </div>
           <Link className="guulak-scroll-link" href="#menu"><ArrowDown size={15} aria-hidden /> Scroll to explore</Link>
         </div>

@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import Image from "next/image";
 import { Search } from "lucide-react";
+import { OrderButton } from "@/components/commerce/OrderProvider";
 import { categories, foods, type Category } from "@/data/site";
 
 export function MenuExplorer({ compact = false, initialCategory = "All" }: { compact?: boolean; initialCategory?: Category | "All" }) {
@@ -29,11 +30,12 @@ export function MenuExplorer({ compact = false, initialCategory = "All" }: { com
               <Image src={item.image} alt={item.alt} fill sizes="(max-width: 640px) 90vw, (max-width: 900px) 48vw, 30vw" className="menu-card-image" />
             </div>
             <div className="menu-card-description"><div><span className="placeholder-label">{item.label}</span><h3>{item.name}</h3><p>{item.descriptor}</p></div></div>
+            <OrderButton className="commerce-card-order" item={item.name}>Pesan Sekarang</OrderButton>
           </article>
         ))}
       </div>
       {!filtered.length && <p role="status" className="menu-empty">No matching items. Try another search.</p>}
-      <p className="data-disclaimer">Foto dari brand guideline GUULAK. Ketersediaan menu dan harga dapat berbeda di outlet.</p>
+      <p className="data-disclaimer">Foto dan pilihan di atas adalah pratinjau dari brand guideline GUULAK. Lihat katalog resmi untuk menu lengkap; harga dan ketersediaan mengikuti platform pemesanan.</p>
     </div>
   );
 }

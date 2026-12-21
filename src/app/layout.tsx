@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { OrderProvider } from "@/components/commerce/OrderProvider";
 import { Header } from "@/components/layout/Header";
 
 export const metadata: Metadata = {
@@ -14,8 +15,10 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <html lang="id">
       <body>
         <a className="skip-link" href="#main">Skip to content</a>
-        <Header />
-        <main id="main">{children}</main>
+        <OrderProvider>
+          <Header />
+          <main id="main">{children}</main>
+        </OrderProvider>
       </body>
     </html>
   );

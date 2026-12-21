@@ -34,7 +34,7 @@ export default function OutletsPage() {
                     <h3>{outlet.name}</h3>
                     <p>{outlet.address}</p>
                     <div className="guulak-outlet-actions">
-                      <a className="button button-dark" href={outletDirectionsUrl(outlet)} target="_blank" rel="noreferrer" aria-label={`Petunjuk arah ke ${outlet.name}`}>Petunjuk Arah</a>
+                      <a className="button button-dark" href={outletDirectionsUrl(outlet)} target="_blank" rel="noreferrer" aria-label={`${outlet.placeId ? "Petunjuk arah ke" : "Cari lokasi"} ${outlet.name}`}>{outlet.placeId ? "Petunjuk Arah" : "Cari Lokasi"}</a>
                       <a className="guulak-outlet-map-link" href={outletMapsUrl(outlet)} target="_blank" rel="noreferrer" aria-label={`Lihat ${outlet.name} di Google Maps`}>Google Maps</a>
                     </div>
                   </article>
@@ -42,7 +42,7 @@ export default function OutletsPage() {
               </div>
             </div>
           ))}
-          <p className="guulak-outlet-note">Alamat berdasarkan listing Google Maps. Cek listing setiap outlet untuk jam operasional terbaru.</p>
+          <p className="guulak-outlet-note">Nama outlet dan lantai mengikuti informasi resmi GUULAK. Cek Google Maps untuk alamat dan jam operasional terbaru. Lokasi persis Pancasila masih perlu dikonfirmasi.</p>
         </div>
       </section>
     </div>

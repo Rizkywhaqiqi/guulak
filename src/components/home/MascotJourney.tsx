@@ -49,7 +49,7 @@ export function MascotJourney() {
       const pageHeight = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
       const progress = clamp(scroll / pageHeight, 0, 1);
       const heroEnd = hero ? hero.offsetTop + hero.offsetHeight : 650;
-      const mobile = window.innerWidth < 800;
+      const mobile = window.innerWidth <= 800;
       const visible = scroll > heroEnd - window.innerHeight * 0.37 && progress < 0.985;
       const moving = now - lastInput < 180;
       const targetPace = moving ? clamp(Math.abs(delta) / dt * 0.45 + 0.28, 0.3, 1) : 0;
@@ -70,7 +70,7 @@ export function MascotJourney() {
       const targetX = clamp(window.innerWidth - width - edge + wobble, 0, window.innerWidth - width);
       const targetY = clamp(
         window.innerHeight * (mobile ? 0.78 + progress * 0.06 : 0.49 + progress * 0.37),
-        88, Math.max(88, window.innerHeight - height - 12)
+        88, Math.max(88, window.innerHeight - height - (mobile ? 100 : 12))
       );
       if (!initialized || !visible) {
         currentX = targetX;
