@@ -221,7 +221,7 @@ button:focus-visible,a:focus-visible,input:focus-visible { outline: 3px solid va
 .mobile-nav a {border-color:#ffffff35}
 .guulak-home {overflow:clip; font-family:Arial,sans-serif}
 .guulak-home section[id] {scroll-margin-top:90px}
-.guulak-home h1,.guulak-home h2 {font-family:"Monument","Arial Black",Arial,sans-serif;font-weight:1000;letter-spacing:-.075em;line-height:.92;margin:0}
+.guulak-home h1,.guulak-home h2 {font-family:"Monument","Arial Black",Arial,sans-serif;font-weight:1000;letter-spacing:-.035em;line-height:.94;margin:0}
 .guulak-home h2 {font-size:clamp(2.7rem,5.6vw,6.5rem)}
 .guulak-home .eyebrow {margin:0 0 14px;font-size:.75rem;letter-spacing:.13em}
 .guulak-hero {background:var(--sun);min-height:clamp(540px,49vw,735px);display:grid;grid-template-columns:49% 51%;overflow:hidden;position:relative}
