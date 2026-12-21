@@ -2,6 +2,8 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
+import { brandImage } from "@/data/site";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 
 const links = [
@@ -10,6 +12,7 @@ const links = [
   { name: "About", href: "/about" },
   { name: "Outlets", href: "/outlets" },
   { name: "Gallery", href: "/gallery" },
+  { name: "Reviews", href: "/#reviews" },
 ];
 
 export function Header() {
@@ -17,7 +20,7 @@ export function Header() {
   return (
     <header className="site-header">
       <div className="container nav-shell">
-        <Link href="/" className="brand-word" aria-label="Guulak home" onClick={() => setOpen(false)}>GUULAK<span className="brand-dot">!</span></Link>
+        <Link href="/" className="brand-word" aria-label="Guulak home" onClick={() => setOpen(false)}><Image src={brandImage("logo")} alt="GUULAK!" width={72} height={62} priority /></Link>
         <nav className="desktop-nav" aria-label="Main navigation">
           {links.map((link) => <Link href={link.href} key={link.href}>{link.name}</Link>)}
         </nav>
