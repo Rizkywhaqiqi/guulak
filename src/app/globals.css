@@ -256,24 +256,7 @@ button:focus-visible,a:focus-visible,input:focus-visible { outline: 3px solid va
 .guulak-hero-type {position:absolute;right:-6%;top:4%;font-family:"Noto Sans CJK KR","Malgun Gothic",sans-serif;font-size:clamp(5rem,11.7vw,15rem);line-height:1.03;font-weight:900;letter-spacing:-.12em;color:var(--sun);transform:rotate(-8deg);opacity:.91}
 .guulak-hero-photo {position:absolute;width:77%;height:78%;top:11%;left:13%;border:3px solid var(--ink);border-radius:20px 130px 20px 20px;overflow:hidden;transform:rotate(5deg);box-shadow:10px 12px var(--ink);background:var(--ink)}
 .guulak-hero-photo img {object-fit:cover;object-position:center 55%}
-.guulak-hero-mascot {position:absolute;bottom:0;left:-6%;width:52%;aspect-ratio:473/590;z-index:2;pointer-events:none}
-.guulak-hero-mascot-shadow {position:absolute;bottom:1%;left:18%;width:65%;height:5%;background:#33333355;filter:blur(5px);border-radius:50%;animation:guulak-hero-shadow 3.8s ease-in-out infinite}
-.guulak-hero-mascot-body {position:absolute;inset:0;transform-origin:center 94%;animation:guulak-hero-hop 3.8s infinite;filter:drop-shadow(5px 8px 4px #33333344)}
-.guulak-hero-mascot-body img {position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center bottom}
-.guulak-mascot-front {animation:guulak-front-pose 3.8s steps(1,end) infinite}
-.guulak-mascot-happy {opacity:0;animation:guulak-happy-pose 3.8s steps(1,end) infinite}
-@keyframes guulak-hero-hop {
-  0%,20%,100% {transform:translate3d(0,0,0) rotate(-2deg) scale(1)}
-  26% {transform:translate3d(0,3px,0) rotate(-5deg) scale(1.065,.94)}
-  38% {transform:translate3d(5px,-27px,0) rotate(5deg) scale(.98,1.04)}
-  48% {transform:translate3d(11px,-49px,0) rotate(3deg) scale(.98,1.035)}
-  62% {transform:translate3d(14px,0,0) rotate(3deg) scale(1.09,.92)}
-  70% {transform:translate3d(9px,-9px,0) rotate(-2deg) scale(.99,1.02)}
-  80% {transform:translate3d(5px,0,0) rotate(-2deg) scale(1)}
-}
-@keyframes guulak-front-pose {0%,35%,80%,100%{opacity:1} 36%,79%{opacity:0}}
-@keyframes guulak-happy-pose {0%,35%,80%,100%{opacity:0} 36%,79%{opacity:1}}
-@keyframes guulak-hero-shadow {0%,26%,62%,100%{transform:scale(1);opacity:.65} 48%{transform:scale(.65);opacity:.32} 70%{transform:scale(.87);opacity:.5}}
+
 
 .guulak-hero-label {position:absolute;right:-2%;bottom:8%;display:grid;gap:2px;background:var(--paper);border:2px solid var(--ink);padding:13px 17px;box-shadow:4px 4px var(--ink);font-size:clamp(.65rem,1.2vw,.95rem);line-height:1.1;font-weight:800;transform:rotate(-7deg);z-index:3}
 .guulak-hero-label strong {font-family:var(--display);font-weight:1000;color:#a43e00}
@@ -315,7 +298,6 @@ button:focus-visible,a:focus-visible,input:focus-visible { outline: 3px solid va
 .guulak-campaign h2 em {color:var(--paper);-webkit-text-stroke:1px var(--ink)}
 .guulak-campaign-art {position:relative;height:100%;min-height:320px;border-left:2px solid var(--ink);overflow:hidden}
 .guulak-campaign-art img {object-fit:cover;object-position:center 55%}
-.guulak-campaign-mascot {position:absolute;right:43%;bottom:-7%;width:clamp(90px,13vw,190px);height:auto;filter:drop-shadow(5px 6px 3px #33333344);z-index:3;pointer-events:none}
 .guulak-story {background:var(--paper)}
 .guulak-story-layout {display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,90px);align-items:center}
 .guulak-story-photo,.guulak-outlet-photo {position:relative;aspect-ratio:1.42;border:2px solid var(--ink);border-radius:14px;overflow:hidden;box-shadow:5px 6px var(--ink)}
@@ -331,7 +313,6 @@ button:focus-visible,a:focus-visible,input:focus-visible { outline: 3px solid va
 .guulak-quote {display:block;color:#a63f00;font-family:Georgia,serif;font-size:6.4rem;line-height:.72;font-weight:700}
 .guulak-review-card p,.guulak-review-card blockquote {margin:0;font-size:clamp(1.1rem,1.7vw,1.5rem);line-height:1.4;font-weight:700}
 .guulak-review-caption,.guulak-review-card figcaption {display:block;padding-top:15px;border-top:1px solid #d8d3c9;margin-top:22px;font-size:.84rem;color:#555}
-.guulak-review-mascot {position:absolute;right:-45px;bottom:-42px;width:clamp(80px,12vw,170px);height:auto;pointer-events:none;filter:drop-shadow(3px 4px 4px #1117);z-index:2}
 .guulak-social {background:var(--paper)}
 .guulak-gallery-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(9px,1.5vw,20px)}
 .guulak-gallery-photo {position:relative;aspect-ratio:1;border:2px solid var(--ink);border-radius:10px;overflow:hidden}
@@ -378,7 +359,6 @@ button:focus-visible,a:focus-visible,input:focus-visible { outline: 3px solid va
   .guulak-hero-art::before {inset:0 -25vw 0 -5vw;transform:none;border-left:0;border-top:2px solid var(--ink)}
   .guulak-hero-type {font-size:clamp(6.5rem,25vw,14rem);right:3%;top:3%}
   .guulak-hero-photo {width:61%;height:80%;left:29%;top:8%;border-radius:12px 75px 12px 12px;box-shadow:6px 7px var(--ink)}
-  .guulak-hero-mascot {width:44%;left:3%;bottom:-1%}
   .guulak-hero-label {right:3%;bottom:9%;padding:9px 11px;box-shadow:3px 3px var(--ink)}
   .guulak-home .button {gap:12px;padding:13px 16px;font-size:.8rem}
   .guulak-menu-intro {display:block}.guulak-menu-intro .guulak-body {margin:15px 0 19px}.guulak-menu-intro .text-link {margin:0}
@@ -398,11 +378,8 @@ button:focus-visible,a:focus-visible,input:focus-visible { outline: 3px solid va
   .guulak-campaign-layout,.guulak-story-layout,.guulak-review-layout {grid-template-columns:1fr;gap:23px}
   .guulak-campaign-layout {gap:0}
   .guulak-campaign-art {min-height:190px;border-left:0;border-top:2px solid var(--ink)}
-  .guulak-campaign-mascot {right:0;bottom:0;width:105px}
   .guulak-story-photo,.guulak-outlet-photo {aspect-ratio:1.5}
   .guulak-review-intro {min-height:0;padding-right:0}
-  .guulak-review-mascot {width:75px;right:0;bottom:-14px}
-  .guulak-review-intro .guulak-body {padding-right:80px;margin-bottom:12px}
   .guulak-review-card {min-height:170px}
   .guulak-gallery-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
   .guulak-footer-grid {grid-template-columns:1fr 1fr}
@@ -416,7 +393,6 @@ button:focus-visible,a:focus-visible,input:focus-visible { outline: 3px solid va
   .guulak-category>div:last-child {font-size:.72rem;min-height:48px}
   .guulak-pick .guulak-arrow {width:26px;height:26px}.guulak-pick .guulak-arrow svg{width:16px}
 }
-@media(prefers-reduced-motion:reduce){.guulak-hero-mascot-body,.guulak-hero-mascot-shadow,.guulak-mascot-front,.guulak-mascot-happy{animation:none}.guulak-mascot-front{opacity:1}.guulak-mascot-happy{opacity:0}.guulak-traveler{display:none}}
 
 /* Outlet locations: shared data, responsive directory and map navigation. */
 .guulak-home-outlets {margin-top:clamp(28px,4vw,50px)}
@@ -519,15 +495,9 @@ button:focus-visible,a:focus-visible,input:focus-visible { outline: 3px solid va
   .guulak-hero-type {animation:guulak-type-in .9s 70ms var(--guulak-ease) backwards;}
   .guulak-hero-photo {animation:guulak-photo-in 1s 100ms cubic-bezier(.2,.85,.28,1.05) backwards;translate:var(--hero-x,0px) var(--hero-y,0px);transition:translate .45s var(--guulak-ease);}
   .guulak-hero-label {animation:guulak-label-pop .65s 430ms var(--guulak-ease) backwards;translate:calc(var(--hero-x,0px) * -.6) calc(var(--hero-y,0px) * -.6);transition:translate .4s var(--guulak-ease);}
-  .guulak-hero-mascot {animation:guulak-mascot-entrance .85s 240ms var(--guulak-ease) backwards;}
   .guulak-hero-art .guulak-hero-type {translate:calc(var(--hero-x,0px) * -.65) calc(var(--hero-y,0px) * -.65);transition:translate .6s var(--guulak-ease);}
   [data-motion-reveal="visible"] {animation:guulak-section-reveal .72s var(--motion-delay,0ms) var(--guulak-ease) backwards;}
   .guulak-category[data-motion-reveal="visible"],.guulak-pick[data-motion-reveal="visible"],.menu-card[data-motion-reveal="visible"],.guulak-gallery-photo[data-motion-reveal="visible"] {animation-name:guulak-card-reveal;}
-  .guulak-campaign-layout[data-motion-reveal="visible"] .guulak-campaign-mascot {animation:guulak-campaign-pop .9s 220ms var(--guulak-ease) backwards;}
-  .guulak-hero[data-motion-paused="true"] .guulak-hero-mascot-body,
-  .guulak-hero[data-motion-paused="true"] .guulak-hero-mascot-shadow,
-  .guulak-hero[data-motion-paused="true"] .guulak-mascot-front,
-  .guulak-hero[data-motion-paused="true"] .guulak-mascot-happy,
   .guulak-hero[data-motion-paused="true"] .guulak-scroll-link svg,
   .marquee[data-motion-paused="true"] .marquee-track {animation-play-state:paused;}
   .guulak-gallery-photo img,.guulak-story-photo img,.guulak-outlet-photo img {transition:transform .65s var(--guulak-ease);}
@@ -564,11 +534,9 @@ button:focus-visible,a:focus-visible,input:focus-visible { outline: 3px solid va
 @keyframes guulak-photo-in {from {opacity:.25;transform:translate3d(24px,36px,0) rotate(-4deg) scale(.91);} to {opacity:1;transform:rotate(5deg);}}
 @keyframes guulak-type-in {from {opacity:.2;transform:translateY(28px) rotate(-12deg) scale(.95);} to {opacity:.91;transform:rotate(-8deg);}}
 @keyframes guulak-label-pop {0% {opacity:0;transform:rotate(-15deg) scale(.68);} 65% {opacity:1;transform:rotate(-3deg) scale(1.06);} 100% {opacity:1;transform:rotate(-7deg) scale(1);}}
-@keyframes guulak-mascot-entrance {0% {opacity:0;translate:-24px 25px;scale:.86;} 70% {opacity:1;translate:0 -6px;scale:1.035;} 100% {opacity:1;translate:0 0;scale:1;}}
 @keyframes guulak-scroll-nudge {0%,55%,100% {translate:0 0;} 72% {translate:0 5px;} 84% {translate:0 0;}}
 @keyframes guulak-section-reveal {from {opacity:.45;translate:0 28px;} to {opacity:1;translate:0 0;}}
 @keyframes guulak-card-reveal {from {opacity:.45;translate:0 22px;scale:.97;} to {opacity:1;translate:0 0;scale:1;}}
-@keyframes guulak-campaign-pop {0% {opacity:0;translate:0 42px;rotate:-8deg;scale:.85;} 70% {opacity:1;translate:0 -8px;rotate:3deg;scale:1.045;} 100% {opacity:1;translate:0 0;rotate:0deg;scale:1;}}
 @keyframes guulak-order-enter {from {opacity:0;translate:0 18px;scale:.97;} to {opacity:1;translate:0 0;scale:1;}}
 @keyframes guulak-sheet-enter {from {translate:0 100%;} to {translate:0 0;}}
 @keyframes guulak-backdrop-in {from {opacity:0;} to {opacity:1;}}
@@ -581,4 +549,38 @@ button:focus-visible,a:focus-visible,input:focus-visible { outline: 3px solid va
 @media(prefers-reduced-motion:reduce) {
   [data-motion-reveal="visible"] {animation:none;}
   .guulak-scroll-progress {display:none;}
+}
+
+
+/* One character, multiple scenic stops. Anchors are empty layout markers. */
+.guulak-home {position:relative;}
+.guulak-mascot-anchor {display:block;pointer-events:none;aspect-ratio:1/1.24;}
+.guulak-mascot-anchor--hero {position:absolute;bottom:0;left:-6%;width:52%;}
+.guulak-mascot-anchor--campaign {position:absolute;left:53%;bottom:4%;width:clamp(94px,11vw,158px);}
+.guulak-mascot-anchor--story {position:absolute;right:3%;bottom:4%;width:clamp(83px,10vw,133px);}
+.guulak-mascot-anchor--outlet {position:absolute;left:3%;bottom:4%;width:clamp(83px,10vw,133px);}
+.guulak-review-end,.guulak-menu-end {display:flex;align-items:center;gap:14px;}
+.guulak-review-end .guulak-body,.guulak-menu-end .guulak-body {flex:1;min-width:0;}
+.guulak-mascot-anchor--reviews {width:clamp(82px,9vw,126px);flex-shrink:0;}
+.guulak-mascot-anchor--menu {width:clamp(68px,6.5vw,93px);flex-shrink:0;}
+.guulak-traveler {position:fixed;top:0;left:0;width:120px;aspect-ratio:1/1.24;transform-origin:top left;z-index:41;opacity:0;pointer-events:none;transition:opacity .18s ease;will-change:transform;}
+.guulak-traveler[data-mode="static"] {position:absolute;transition:none;will-change:auto;}
+.guulak-traveler-body img {transition:none;}
+.guulak-traveler-body {filter:drop-shadow(3px 4px 3px #33333344);}
+@media(prefers-reduced-motion:no-preference) {
+  .guulak-traveler[data-state="resting"]:not([data-stop="rail"]) .guulak-traveler-body {animation:guulak-dock-idle 2.7s ease-in-out infinite;}
+  @keyframes guulak-dock-idle {0%,65%,100% {translate:0 0;rotate:0deg;} 78% {translate:0 -3px;rotate:-2deg;} 90% {translate:0 -1px;rotate:1deg;}}
+}
+@media(max-width:800px) {
+  .guulak-mascot-anchor--hero {width:44%;left:3%;bottom:-1%;}
+  .guulak-mascot-anchor--campaign {left:4%;bottom:3%;width:88px;}
+  .guulak-mascot-anchor--story,.guulak-mascot-anchor--outlet {width:78px;}
+  .guulak-mascot-anchor--reviews {width:76px;}
+  .guulak-mascot-anchor--menu {width:72px;}
+  .guulak-review-end .guulak-body,.guulak-menu-end .guulak-body {padding-right:0;}
+  .guulak-traveler {width:120px;}
+}
+@media(prefers-reduced-motion:reduce) {
+  .guulak-traveler[data-mode="static"] {display:block;animation:none;transition:none;}
+  .guulak-traveler-body,.guulak-traveler-body img {animation:none;transition:none;}
 }

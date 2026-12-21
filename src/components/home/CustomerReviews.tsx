@@ -1,5 +1,4 @@
-import Image from "next/image";
-import { brandImage, customerReviews } from "@/data/site";
+import { customerReviews } from "@/data/site";
 
 export function CustomerReviews() {
   return (
@@ -8,8 +7,7 @@ export function CustomerReviews() {
         <div className="guulak-review-intro">
           <p className="eyebrow">CUSTOMER REVIEWS</p>
           <h2 id="reviews-heading">WHAT THEY<br/><em>SAY ABOUT US.</em></h2>
-          <p className="guulak-body">Cerita dan pengalaman pelanggan GUULAK.</p>
-          <Image className="guulak-review-mascot" src={brandImage("happy")} alt="" width={200} height={200} />
+          <div className="guulak-review-end"><p className="guulak-body">Cerita dan pengalaman pelanggan GUULAK.</p><span className="guulak-mascot-anchor guulak-mascot-anchor--reviews" data-mascot-stop="reviews" aria-hidden="true" /></div>
         </div>
         <div className="guulak-review-list">
           {customerReviews.length ? customerReviews.map((review) => (

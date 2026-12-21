@@ -28,13 +28,7 @@ export function Hero() {
             <Image src={brandImage("hero")} alt="Hidangan GUULAK dengan saus Korea" fill priority sizes="(max-width: 767px) 74vw, 38vw" />
           </div>
           <div className="guulak-hero-label"><span>GOOD FOOD.</span><strong>GOOD MOOD.</strong></div>
-          <div className="guulak-hero-mascot" role="img" aria-label="Maskot GUULAK">
-            <span className="guulak-hero-mascot-shadow" aria-hidden="true" />
-            <div className="guulak-hero-mascot-body" aria-hidden="true">
-              <Image className="guulak-mascot-front" src={brandImage("front")} alt="" width={473} height={590} sizes="(max-width: 800px) 45vw, 28vw" priority />
-              <Image className="guulak-mascot-happy" src={brandImage("happy")} alt="" width={308} height={461} sizes="(max-width: 800px) 45vw, 28vw" priority />
-            </div>
-          </div>
+          <span className="guulak-mascot-anchor guulak-mascot-anchor--hero" data-mascot-stop="hero" aria-hidden="true" />
         </div>
       </div>
     </section>
