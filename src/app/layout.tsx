@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { MotionDirector } from "@/components/motion/MotionDirector";
 import { OrderProvider } from "@/components/commerce/OrderProvider";
 import { Header } from "@/components/layout/Header";
 
@@ -18,6 +19,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <OrderProvider>
           <Header />
           <main id="main">{children}</main>
+          <MotionDirector />
         </OrderProvider>
       </body>
     </html>

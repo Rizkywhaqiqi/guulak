@@ -500,3 +500,85 @@ button:focus-visible,a:focus-visible,input:focus-visible { outline: 3px solid va
   .commerce-menu-actions .button {flex:1;min-width:120px;}
 }
 @media(prefers-reduced-motion:reduce) {.commerce-dialog[open]{animation:none}.commerce-platform,.commerce-card-order{transition:none}}
+
+
+/* Motion direction: quick entrances, playful food photography and readable scroll reveals. */
+:root { --guulak-ease: cubic-bezier(.22,1,.36,1); }
+.motion-hero-line {display:block;}
+@media(prefers-reduced-motion:no-preference) {
+  .guulak-hero-kicker {animation:guulak-copy-in .55s var(--guulak-ease) both;}
+  .motion-hero-line {animation:guulak-headline-in .78s var(--guulak-ease) backwards;}
+  .motion-hero-line:nth-child(1) {animation-delay:75ms;}
+  .motion-hero-line:nth-child(2) {animation-delay:185ms;}
+  .motion-hero-line:nth-child(3) {animation-delay:295ms;}
+  .guulak-lead {animation:guulak-copy-in .65s 390ms var(--guulak-ease) backwards;}
+  .guulak-hero-actions > * {animation:guulak-copy-in .58s 480ms var(--guulak-ease) backwards;}
+  .guulak-hero-actions > :nth-child(2) {animation-delay:550ms;}
+  .guulak-scroll-link {animation:guulak-copy-in .6s 650ms var(--guulak-ease) backwards;}
+  .guulak-scroll-link svg {animation:guulak-scroll-nudge 2.2s 1s ease-in-out infinite;}
+  .guulak-hero-type {animation:guulak-type-in .9s 70ms var(--guulak-ease) backwards;}
+  .guulak-hero-photo {animation:guulak-photo-in 1s 100ms cubic-bezier(.2,.85,.28,1.05) backwards;translate:var(--hero-x,0px) var(--hero-y,0px);transition:translate .45s var(--guulak-ease);}
+  .guulak-hero-label {animation:guulak-label-pop .65s 430ms var(--guulak-ease) backwards;translate:calc(var(--hero-x,0px) * -.6) calc(var(--hero-y,0px) * -.6);transition:translate .4s var(--guulak-ease);}
+  .guulak-hero-mascot {animation:guulak-mascot-entrance .85s 240ms var(--guulak-ease) backwards;}
+  .guulak-hero-art .guulak-hero-type {translate:calc(var(--hero-x,0px) * -.65) calc(var(--hero-y,0px) * -.65);transition:translate .6s var(--guulak-ease);}
+  [data-motion-reveal="visible"] {animation:guulak-section-reveal .72s var(--motion-delay,0ms) var(--guulak-ease) backwards;}
+  .guulak-category[data-motion-reveal="visible"],.guulak-pick[data-motion-reveal="visible"],.menu-card[data-motion-reveal="visible"],.guulak-gallery-photo[data-motion-reveal="visible"] {animation-name:guulak-card-reveal;}
+  .guulak-campaign-layout[data-motion-reveal="visible"] .guulak-campaign-mascot {animation:guulak-campaign-pop .9s 220ms var(--guulak-ease) backwards;}
+  .guulak-hero[data-motion-paused="true"] .guulak-hero-mascot-body,
+  .guulak-hero[data-motion-paused="true"] .guulak-hero-mascot-shadow,
+  .guulak-hero[data-motion-paused="true"] .guulak-mascot-front,
+  .guulak-hero[data-motion-paused="true"] .guulak-mascot-happy,
+  .guulak-hero[data-motion-paused="true"] .guulak-scroll-link svg,
+  .marquee[data-motion-paused="true"] .marquee-track {animation-play-state:paused;}
+  .guulak-gallery-photo img,.guulak-story-photo img,.guulak-outlet-photo img {transition:transform .65s var(--guulak-ease);}
+  .commerce-dialog[open] {animation:guulak-order-enter .38s var(--guulak-ease) backwards;}
+  .commerce-dialog[open]::backdrop {animation:guulak-backdrop-in .25s ease-out;}
+  .commerce-dialog[open] .commerce-platform {animation:guulak-card-reveal .44s var(--guulak-ease) backwards;}
+  .commerce-dialog[open] .commerce-platform:nth-child(1) {animation-delay:55ms;}
+  .commerce-dialog[open] .commerce-platform:nth-child(2) {animation-delay:110ms;}
+  .commerce-dialog[open] .commerce-platform:nth-child(3) {animation-delay:165ms;}
+  .commerce-dialog[open] .commerce-platform:nth-child(4) {animation-delay:220ms;}
+  .commerce-dialog[open] .commerce-support {animation:guulak-copy-in .4s 270ms var(--guulak-ease) backwards;}
+  .menu-card-picture {transition:translate .26s var(--guulak-ease),box-shadow .26s var(--guulak-ease);}
+  .filter-button,.commerce-mobile-nav a,.commerce-mobile-order,.commerce-card-order {transition:background .2s ease,color .2s ease,scale .16s var(--guulak-ease),box-shadow .2s ease;}
+  .filter-button:active,.commerce-mobile-order:active,.commerce-card-order:active,.commerce-platform:active {scale:.97;}
+  .desktop-nav a::after {transition:transform .25s var(--guulak-ease);}
+  .guulak-scroll-progress {display:none;position:fixed;left:0;top:0;right:0;height:3px;background:var(--orange);z-index:80;pointer-events:none;transform-origin:left;}
+  @supports (animation-timeline:scroll()) {
+    .guulak-scroll-progress {display:block;animation:guulak-scroll-progress linear both;animation-timeline:scroll(root block);}
+    .guulak-hero-photo img {animation:guulak-photo-parallax linear both;animation-timeline:scroll(root block);animation-range:0px 650px;}
+  }
+  @media(hover:hover) and (pointer:fine) {
+    .guulak-gallery-photo:hover img,.guulak-story-photo:hover img,.guulak-outlet-photo:hover img {transform:scale(1.065);}
+    .menu-card:hover .menu-card-picture {translate:0 -4px;box-shadow:4px 7px var(--ink);}
+    .commerce-platform:hover .commerce-platform-action {background:#171717;}
+  }
+  @media(max-width:800px) {
+    .commerce-dialog[open] {animation:guulak-sheet-enter .4s var(--guulak-ease) backwards;}
+    [data-motion-reveal="visible"] {animation-duration:.62s;animation-delay:calc(var(--motion-delay,0ms) * .65);}
+    .guulak-hero-photo,.guulak-hero-type,.guulak-hero-label {translate:none;}
+  }
+}
+@keyframes guulak-headline-in {from {opacity:.2;translate:0 .42em;scale:.975 1.02;} to {opacity:1;translate:0 0;scale:1;}}
+@keyframes guulak-copy-in {from {opacity:.35;translate:0 16px;} to {opacity:1;translate:0 0;}}
+@keyframes guulak-photo-in {from {opacity:.25;transform:translate3d(24px,36px,0) rotate(-4deg) scale(.91);} to {opacity:1;transform:rotate(5deg);}}
+@keyframes guulak-type-in {from {opacity:.2;transform:translateY(28px) rotate(-12deg) scale(.95);} to {opacity:.91;transform:rotate(-8deg);}}
+@keyframes guulak-label-pop {0% {opacity:0;transform:rotate(-15deg) scale(.68);} 65% {opacity:1;transform:rotate(-3deg) scale(1.06);} 100% {opacity:1;transform:rotate(-7deg) scale(1);}}
+@keyframes guulak-mascot-entrance {0% {opacity:0;translate:-24px 25px;scale:.86;} 70% {opacity:1;translate:0 -6px;scale:1.035;} 100% {opacity:1;translate:0 0;scale:1;}}
+@keyframes guulak-scroll-nudge {0%,55%,100% {translate:0 0;} 72% {translate:0 5px;} 84% {translate:0 0;}}
+@keyframes guulak-section-reveal {from {opacity:.45;translate:0 28px;} to {opacity:1;translate:0 0;}}
+@keyframes guulak-card-reveal {from {opacity:.45;translate:0 22px;scale:.97;} to {opacity:1;translate:0 0;scale:1;}}
+@keyframes guulak-campaign-pop {0% {opacity:0;translate:0 42px;rotate:-8deg;scale:.85;} 70% {opacity:1;translate:0 -8px;rotate:3deg;scale:1.045;} 100% {opacity:1;translate:0 0;rotate:0deg;scale:1;}}
+@keyframes guulak-order-enter {from {opacity:0;translate:0 18px;scale:.97;} to {opacity:1;translate:0 0;scale:1;}}
+@keyframes guulak-sheet-enter {from {translate:0 100%;} to {translate:0 0;}}
+@keyframes guulak-backdrop-in {from {opacity:0;} to {opacity:1;}}
+@keyframes guulak-scroll-progress {from {transform:scaleX(0);} to {transform:scaleX(1);}}
+@keyframes guulak-photo-parallax {from {transform:scale(1.07) translateY(-1.5%);} to {transform:scale(1.12) translateY(2.5%);}}
+.guulak-scroll-progress {display:none;}
+@media(prefers-reduced-motion:no-preference) {
+  @supports (animation-timeline:scroll()) {.guulak-scroll-progress {display:block;}}
+}
+@media(prefers-reduced-motion:reduce) {
+  [data-motion-reveal="visible"] {animation:none;}
+  .guulak-scroll-progress {display:none;}
+}

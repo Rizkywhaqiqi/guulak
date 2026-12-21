@@ -10,7 +10,11 @@ export function Hero() {
       <div className="container guulak-hero-layout">
         <div className="guulak-hero-copy">
           <p className="eyebrow guulak-hero-kicker"><span className="guulak-dot" aria-hidden="true"/> KOREAN STREET FOOD <span className="guulak-kicker-divider" aria-hidden="true"/> PONTIANAK</p>
-          <h1 id="hero-heading">RASA SERU.<br/><em>MOMEN</em><br/>BARENG<span className="guulak-hero-mark">!</span></h1>
+          <h1 id="hero-heading" aria-label="Rasa seru. Momen bareng!">
+            <span className="motion-hero-line">RASA SERU.</span>
+            <span className="motion-hero-line"><em>MOMEN</em></span>
+            <span className="motion-hero-line">BARENG<span className="guulak-hero-mark">!</span></span>
+          </h1>
           <p className="guulak-lead">Rasa Korea, suasana seru, dan selalu ada alasan untuk makan bareng.</p>
           <div className="guulak-hero-actions">
             <OrderButton className="button button-dark">Order Now</OrderButton>
