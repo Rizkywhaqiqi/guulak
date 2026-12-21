@@ -16,7 +16,7 @@ export default function HomePage() {
         <div className="container guulak-menu-layout">
           <div className="guulak-menu-intro"><p className="eyebrow">EXPLORE OUR MENU</p><h2>WHAT ARE<br/>YOU <em>CRAVING?</em></h2><p className="guulak-body">Dari rice bowl sampai camilan Korea. Pilih rasa yang pas buat kamu.</p><Link href="/menu" className="text-link">See all menu <ArrowUpRight size={19} aria-hidden /></Link></div>
           <div className="guulak-category-grid">
-            {categories.map((category) => <Link className="guulak-category" href={`/menu?category=${category.id}`} key={category.id}><div className="guulak-category-photo"><Image src={category.image} alt={category.alt} fill sizes="(max-width: 767px) 45vw, 22vw"/></div><div><strong>{category.name}</strong><span className="guulak-arrow"><ArrowUpRight size={19} aria-hidden /></span></div></Link>)}
+            {categories.map((category) => <Link className="guulak-category" href={`/menu?category=${category.id}`} key={category.id}><div className="guulak-category-photo"><Image src={category.image} alt={category.alt} fill sizes="(max-width: 767px) 45vw, 22vw"/></div><div><strong>{category.name}</strong></div></Link>)}
           </div>
         </div>
       </section>
@@ -24,7 +24,7 @@ export default function HomePage() {
         <div className="container">
           <div className="guulak-heading"><div><p className="eyebrow">GUULAK MENU PICKS</p><h2>YOUR NEXT <em>FAVORITE.</em></h2></div><Link href="/menu" className="button button-outline">View Menu <ArrowUpRight size={20} aria-hidden /></Link></div>
           <div className="guulak-pick-grid">
-            {foods.map((food, index) => <Link className={`guulak-pick ${index === 0 ? "guulak-pick-feature" : ""}`} href={`/menu?category=${food.category}`} key={food.id}><div className="guulak-pick-photo"><Image src={food.image} alt={food.alt} fill sizes="(max-width: 767px) 85vw, 35vw"/></div><div className="guulak-pick-copy"><div><h3>{food.name}</h3><p>{food.descriptor}</p></div><span className="guulak-arrow"><ArrowUpRight size={20} aria-hidden /></span></div></Link>)}
+            {foods.map((food, index) => <Link className={`guulak-pick ${index === 0 ? "guulak-pick-feature" : ""}`} href={`/menu?category=${food.category}`} key={food.id}><div className="guulak-pick-photo"><Image src={food.image} alt={food.alt} fill sizes="(max-width: 767px) 85vw, 35vw"/></div><div className="guulak-pick-copy"><div><h3>{food.name}</h3><p>{food.descriptor}</p></div></div></Link>)}
           </div>
         </div>
       </section>
