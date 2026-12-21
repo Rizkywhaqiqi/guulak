@@ -16,7 +16,7 @@ Open http://localhost:3000.
 
 ## Pages
 
-- \`/\` — Bold Pop Editorial homepage with scroll-linked mascot and reviews
+- \`/\` — Korean Street Pop homepage (Bold Pop Editorial, Soft Neo-Brutalism) with scroll-linked mascot and reviews
 - \`/menu\` — interactive searchable/filterable menu preview
 - \`/about\`, \`/outlets\`, \`/gallery\`, \`/contact\` — company profile supporting pages
 
