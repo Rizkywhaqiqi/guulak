@@ -26,7 +26,7 @@ export function MascotJourney() {
     const header = document.querySelector<HTMLElement>(".site-header");
     const mobileNav = document.querySelector<HTMLElement>(".commerce-mobile-nav");
     const container = home.querySelector<HTMLElement>(".guulak-hero-layout");
-    const footer = home.querySelector<HTMLElement>(".guulak-footer");
+    const footer = document.getElementById("site-footer");
     const preference = window.matchMedia("(prefers-reduced-motion: reduce)");
     let frame = 0;
     let lastTime = 0;
